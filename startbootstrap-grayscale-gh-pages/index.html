@@ -3,154 +3,124 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="ọmọjuayélọ's site is getting updated. For the latest info and engagements, open the CV." />
-    <meta name="author" content="ọmọjuayélọ" />
-    <title>under construction · ọmọjuayélọ</title>
+    <meta name="description" content="Enoch Oluwafemi Iwala's site is getting updated. For the latest info and engagements, open the CV." />
+    <meta name="author" content="Enoch Oluwafemi Iwala" />
+    <title>Under construction · Enoch Oluwafemi Iwala</title>
     <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet" />
     <style>
         :root {
-            --bg: #11110f;
-            --ink: #f4f1e8;
-            --muted: #b7b2a4;
-            --lime: #d6ff4a;
-            --pink: #ff5ea8;
-            --card: #1c1c18;
-            --line: #2e2e28;
+            --bg: #f6f4f0;
+            --ink: #2c2a26;
+            --muted: #5f5b54;
+            --line: #ddd8d0;
+            --accent: #3d4f46;
         }
         * { box-sizing: border-box; }
         html, body { margin: 0; min-height: 100%; }
         body {
-            font-family: "IBM Plex Sans", system-ui, sans-serif;
-            background:
-                radial-gradient(circle at 12% 18%, rgba(214, 255, 74, 0.16), transparent 32%),
-                radial-gradient(circle at 88% 8%, rgba(255, 94, 168, 0.18), transparent 28%),
-                var(--bg);
+            font-family: "Source Sans 3", system-ui, sans-serif;
+            background: var(--bg);
             color: var(--ink);
             min-height: 100vh;
             display: flex;
             align-items: center;
             justify-content: center;
-            padding: 1.25rem;
+            padding: 1.5rem;
         }
         main {
-            width: min(40rem, 100%);
-            background: var(--card);
-            border: 1px solid var(--line);
-            border-radius: 1.5rem;
-            padding: 1.5rem 1.25rem 1.35rem;
-            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+            width: min(36rem, 100%);
         }
         .badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.45rem;
             margin: 0 0 1rem;
-            padding: 0.35rem 0.7rem;
-            border-radius: 999px;
-            background: var(--lime);
-            color: #14140f;
-            font-family: "Space Grotesk", sans-serif;
-            font-size: 0.78rem;
-            font-weight: 700;
-            letter-spacing: 0.04em;
-            text-transform: lowercase;
-        }
-        .badge::before {
-            content: "";
-            width: 0.55rem;
-            height: 0.55rem;
-            border-radius: 50%;
-            background: var(--pink);
+            color: var(--accent);
+            font-size: 0.82rem;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
         }
         .name {
-            margin: 0 0 0.45rem;
-            color: var(--lime);
-            font-family: "Space Grotesk", sans-serif;
+            margin: 0 0 0.65rem;
+            color: var(--muted);
             font-size: 1rem;
-            font-weight: 700;
-            letter-spacing: 0.01em;
+            font-weight: 600;
         }
         h1 {
-            margin: 0 0 0.75rem;
-            font-family: "Space Grotesk", sans-serif;
-            font-size: clamp(2rem, 8vw, 3.15rem);
-            line-height: 0.95;
-            letter-spacing: -0.04em;
+            margin: 0 0 0.85rem;
+            font-family: "Source Serif 4", Georgia, serif;
+            font-size: clamp(1.85rem, 5vw, 2.6rem);
+            font-weight: 600;
+            line-height: 1.15;
+            letter-spacing: -0.02em;
         }
         p {
-            margin: 0 0 1.15rem;
+            margin: 0 0 1.25rem;
             color: var(--muted);
             font-size: 1.05rem;
-            line-height: 1.5;
+            line-height: 1.6;
         }
         .cv {
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            width: 100%;
-            min-height: 3.15rem;
-            padding: 0.85rem 1.1rem;
-            border-radius: 999px;
-            background: var(--lime);
-            color: #14140f;
-            font-family: "Space Grotesk", sans-serif;
-            font-weight: 700;
-            font-size: 1.05rem;
+            min-height: 2.85rem;
+            padding: 0.7rem 1.15rem;
+            border-radius: 0.4rem;
+            background: var(--accent);
+            color: #f7f6f3;
+            font-weight: 600;
+            font-size: 1rem;
             text-decoration: none;
         }
         .cv:hover, .cv:focus-visible {
-            outline: 3px solid var(--pink);
+            background: #314038;
+            outline: 2px solid var(--accent);
             outline-offset: 3px;
         }
         .hint {
-            margin: 0.7rem 0 1.25rem;
-            font-size: 0.9rem;
+            margin: 0.85rem 0 1.6rem;
+            font-size: 0.95rem;
         }
         .reach {
-            margin: 0 0 0.65rem;
+            margin: 0 0 0.7rem;
+            padding-top: 1.15rem;
+            border-top: 1px solid var(--line);
             color: var(--ink);
-            font-size: 0.92rem;
+            font-size: 0.95rem;
             font-weight: 600;
         }
         .links {
             display: flex;
             flex-wrap: wrap;
-            gap: 0.55rem;
+            gap: 0.45rem 1rem;
         }
         .links a {
-            color: var(--ink);
+            color: var(--accent);
             text-decoration: none;
-            border: 1px solid var(--line);
-            border-radius: 999px;
-            padding: 0.45rem 0.75rem;
-            font-size: 0.88rem;
-            background: #161613;
+            font-size: 0.95rem;
         }
         .links a:hover, .links a:focus-visible {
-            border-color: var(--lime);
-            color: var(--lime);
+            text-decoration: underline;
         }
-        @media (min-width: 640px) {
-            main { padding: 2rem 1.8rem 1.7rem; }
-            .cv { width: auto; min-width: 14rem; }
+        @media (max-width: 420px) {
+            .cv { width: 100%; }
         }
     </style>
-    <meta property="og:title" content="under construction · ọmọjuayélọ" />
-    <meta property="og:description" content="ọmọjuayélọ's site is getting updated. For the latest info and engagements, open the CV." />
+    <meta property="og:title" content="Under construction · Enoch Oluwafemi Iwala" />
+    <meta property="og:description" content="Enoch Oluwafemi Iwala's site is getting updated. For the latest info and engagements, open the CV." />
     <meta property="og:type" content="website" />
 </head>
 <body>
     <main>
-        <p class="badge">under construction</p>
-        <p class="name">ọmọjuayélọ</p>
-        <h1>site's getting a glow-up</h1>
-        <p>hey — ọmọjuayélọ's page is mid-update rn. for the latest info and any engagements, open the CV.</p>
-        <a class="cv" href="cv/Enocholuwafemiiwala.pdf">open the CV</a>
-        <p class="hint">that's the current CV. this site will come back after the revamp.</p>
-        <p class="reach">still wanna reach out?</p>
+        <p class="badge">Under construction</p>
+        <p class="name">Enoch Oluwafemi Iwala</p>
+        <h1>This site is being updated</h1>
+        <p>The page is temporarily offline while the site is updated. For the latest information and engagements, open the CV.</p>
+        <a class="cv" href="cv/Enocholuwafemiiwala.pdf">Open the CV</a>
+        <p class="hint">This is the current CV. The site will return after the update.</p>
+        <p class="reach">Contact</p>
         <div class="links">
             <a href="mailto:enochiwala2021@gmail.com">email</a>
             <a href="tel:+2349061501803">+234 (906) 1501-803</a>
