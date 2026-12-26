@@ -231,7 +231,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
   border-bottom: 1px solid #3a2c24;
 }
 .page-personal .nav a { color: #f6eadc; }
-.page-personal .switch {
+.page-personal .nav a.switch {
   background: #f6eadc;
   color: #1b1411;
   border-color: #f6eadc;
@@ -395,7 +395,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
   border-bottom: 1px solid #e2ddd4;
 }
 .page-formal .nav a { color: #1b1a17; }
-.page-formal .switch {
+.page-formal .nav a.switch {
   background: #1f4d3a;
   color: #f6f4ef;
   border-color: #1f4d3a;
@@ -489,10 +489,12 @@ button, a { -webkit-tap-highlight-color: transparent; }
 }
 
 @media (max-width: 820px) {
-  .tickets { grid-template-columns: 1fr; gap: 0.75rem; padding-top: 0.85rem; padding-bottom: 1.4rem; }
-  .ticket { min-height: 11.5rem; border-radius: 1.15rem; padding: 1.1rem 1.15rem 1.05rem; }
-  .ticket h2 { margin-top: 0.7rem; }
-  .door-head { padding-top: 1.1rem; }
+  .tickets { grid-template-columns: 1fr; gap: 0.65rem; padding-top: 0.7rem; padding-bottom: 1.1rem; }
+  .ticket { min-height: 10.4rem; border-radius: 1.15rem; padding: 0.95rem 1.05rem 0.9rem; }
+  .ticket h2 { margin-top: 0.45rem; font-size: 1.7rem; }
+  .ticket p { margin-bottom: 0.7rem; }
+  .door-head { padding-top: 0.85rem; }
+  .door-head h1 { font-size: 2.35rem; }
   .ticket-personal::after,
   .ticket-formal::before { display: none; }
   .note-grid, .formal-hero, .entry { grid-template-columns: 1fr; }
@@ -501,7 +503,10 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .brand { padding-top: 0.35rem; }
 }
 @media (max-width: 520px) {
+  .top { flex-direction: column; align-items: stretch; }
+  .nav { justify-content: flex-start; }
   .nav a, .switch { font-size: 0.84rem; padding: 0.4rem 0.58rem; }
+  .nav a.switch { white-space: nowrap; }
   .post-card { grid-template-columns: 1fr; }
   .hero-personal { padding-top: 2.1rem; }
 }
